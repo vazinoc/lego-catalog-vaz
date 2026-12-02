@@ -1,0 +1,19 @@
+appId: com.sivochka.lego.wedo.catalog
+productName: LEGO WeDo Catalog
+directories:
+  output: dist
+files:
+  - "**/*"
+  - "!dist{,/**/*}"
+  - "!android{,/**/*}"
+  - "!node_modules/.cache{,/**/*}"
+win:
+  target:
+    - nsis
+    - portable
+  artifactName: "LEGO-WeDo-Catalog-${version}-${arch}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+portable:
+  artifactName: "LEGO-WeDo-Catalog-${version}-${arch}-portable.${ext}"
