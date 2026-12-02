@@ -1,0 +1,18 @@
+{
+  "name": "lego-wedo-catalog-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Android and Windows wrappers for the LEGO WeDo 2.0 Catalog",
+  "scripts": {
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "windows:build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
+    "electron": "^38.2.1",
+    "electron-builder": "^26.0.12"
+  }
+}
